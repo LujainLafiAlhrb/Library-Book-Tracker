@@ -1,0 +1,7 @@
+A Book:Author B:1234567890124:3
+B Book:Author A:1234567890123:2
+Clean Code:Robert Martin:9780132350884:5
+Effective Java:Joshua Bloch:9780134685991:4
+Effective Java:Joshua Bloch:9780134685991:4
+X Book:Author N:1234567890111:5
+Z Book:Author C:1234567890125:1
